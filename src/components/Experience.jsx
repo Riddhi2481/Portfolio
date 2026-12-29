@@ -8,8 +8,8 @@ export function Experience() {
     <Section
       id="experience"
       eyebrow="Experience Timeline"
-      title="Professional backend delivery at Ananta Services."
-      description="A focused timeline of enterprise backend work, API development, database optimization, secure authentication, and Agile collaboration."
+      title="Current freelance work and previous Java experience."
+      description="A focused timeline of current full-stack development and earlier Java work at Ananta Services."
       className="bg-white dark:bg-ink"
     >
       <div className="relative">

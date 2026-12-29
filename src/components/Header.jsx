@@ -37,7 +37,7 @@ export function Header({ isDark, onToggleTheme }) {
           </span>
           <span>
             <span className="block text-sm font-extrabold text-ink dark:text-paper">{profile.name}</span>
-            <span className="block text-xs font-semibold text-slate-500 dark:text-slate-400">Backend Java Developer</span>
+            <span className="block text-xs font-semibold text-slate-500 dark:text-slate-400">{profile.title}</span>
           </span>
         </a>
 

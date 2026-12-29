@@ -19,17 +19,17 @@ import {
 
 export const profile = {
   name: "Riddhi Thakkar",
-  title: "Backend Java Developer",
-  experience: "2 Years",
+  title: "Full Stack Developer | Java & Spring Boot | Freelancer",
+  experience: "3+ Years",
   company: "Ananta Services",
   location: "Vadodara, Gujarat, India",
   email: "riddhithakkar2481@gmail.com",
   phone: "+91 9909462641",
   resume: "/Riddhi_Thakkar_Resume.pdf",
   summary:
-    "Results-driven Backend Java Developer with 2 years of experience designing, developing, and maintaining scalable enterprise applications with Java, Spring Boot, REST APIs, Microservices, MySQL, Hibernate/JPA, and secure authentication mechanisms.",
+    "With 3+ years of professional experience, I currently work as a Freelance Full Stack Developer, building web applications across frontend, backend, database integration, and AI-based applications. My background includes Java, Spring Boot, React.js, Node.js, Express.js, MongoDB, MySQL, REST APIs, and Git.",
   objective:
-    "Focused on building reliable backend architectures, fast data access layers, secure API ecosystems, and maintainable services that help product teams ship confidently.",
+    "I develop full-stack web applications with maintainable frontend and backend components, connected through reliable APIs and well-integrated databases.",
 };
 
 export const navItems = [
@@ -56,6 +56,9 @@ export const skillGroups = [
   {
     title: "Backend Development",
     items: [
+      "React.js",
+      "Node.js",
+      "Express.js",
       "Java",
       "Spring Boot",
       "Spring MVC",
@@ -68,7 +71,7 @@ export const skillGroups = [
   },
   {
     title: "Database",
-    items: ["MySQL", "SQL", "Database Design", "Query Optimization"],
+    items: ["MongoDB", "MySQL", "SQL", "Database Design", "Query Optimization"],
   },
   {
     title: "Security",
@@ -95,9 +98,18 @@ export const skillGroups = [
 
 export const experience = [
   {
+    company: "Self-Employed",
+    role: "Freelance Full Stack Developer – Self-Employed",
+    duration: "August 2026 – Present",
+    achievements: [
+      "Developing web applications for clients across frontend, backend, database integration, and AI-based applications.",
+      "Working with Java, Spring Boot, React.js, Node.js, Express.js, MongoDB, MySQL, REST APIs, and Git.",
+    ],
+  },
+  {
     company: "Ananta Services",
-    role: "Backend Java Developer",
-    duration: "July 2024 - Dec 2025",
+    role: "Java Developer",
+    duration: "2 years",
     achievements: [
       "Developed enterprise-level backend applications using Java and Spring Boot.",
       "Designed RESTful APIs consumed by frontend applications and external services.",
@@ -135,6 +147,32 @@ export const experience = [
 //   }
 // ];
 export const projects = [
+  {
+    title: "TeamFlow – Task Management System",
+    category: "Self-developed Full Stack MERN Application",
+    image: "/assets/backend-architecture-hero.png",
+    description:
+      "A full-stack task management application designed to streamline project management, task assignments, team collaboration, and workflow tracking.",
+    stack: [
+      "React.js",
+      "Vite",
+      "Node.js",
+      "Express.js",
+      "MongoDB",
+      "REST APIs",
+      "JWT Authentication",
+      "Cloudinary",
+    ],
+    features: [
+      "User authentication and authorization",
+      "Project and task management",
+      "Drag-and-drop task management",
+      "Comments and notifications",
+      "File attachments",
+      "Responsive user interface",
+    ],
+    demo: "https://mern-taskmanagement-frontend.vercel.app/login",
+  },
   {
     title: "Interview Management System",
     category: "Enterprise",

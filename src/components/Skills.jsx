@@ -7,8 +7,8 @@ export function Skills() {
     <Section
       id="skills"
       eyebrow="Technical Skills"
-      title="A backend stack built for secure APIs and data-heavy applications."
-      description="Core capabilities across backend development, databases, security, tooling, and delivery practices."
+      title="A full-stack development toolkit for web applications."
+      description="Core capabilities across frontend, backend, databases, REST APIs, security, and delivery tooling."
       className="bg-paper dark:bg-slate-950"
     >
       <div className="grid gap-6 lg:grid-cols-[0.95fr_1.05fr]">

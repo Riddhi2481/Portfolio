@@ -2,7 +2,7 @@ import { motion } from 'framer-motion';
 import { FaArrowDown, FaDownload, FaEnvelope, FaLocationDot } from 'react-icons/fa6';
 import { profile, socialLinks } from '../data/portfolio';
 
-const words = ['Spring Boot APIs', 'Secure JWT Auth', 'MySQL Performance', 'Scalable Services'];
+const words = ['Full Stack Applications', 'Spring Boot APIs', 'React.js Interfaces', 'MongoDB & MySQL'];
 
 export function Hero() {
   return (
@@ -18,7 +18,7 @@ export function Hero() {
 
       <div className="relative mx-auto grid min-h-[calc(100vh-6rem)] max-w-7xl items-center gap-10 px-4 pb-12 sm:px-6 lg:grid-cols-[1.05fr_0.95fr] lg:px-8">
         <motion.div initial={{ opacity: 0, y: 32 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.7 }}>
-          <p className="eyebrow">Available for Backend Java roles</p>
+          <p className="eyebrow">Freelance Full Stack Developer</p>
           <h1 className="mt-5 max-w-4xl text-4xl font-extrabold leading-tight text-ink sm:text-6xl lg:text-7xl dark:text-paper">
             {profile.name}
           </h1>

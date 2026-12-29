@@ -1,6 +1,6 @@
 import { useState } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
-import { FaExternalLinkAlt, FaGithub } from 'react-icons/fa';
+import { FaExternalLinkAlt } from 'react-icons/fa';
 import { projects } from '../data/portfolio';
 import { Section } from './Section';
 
@@ -55,14 +55,17 @@ export function Projects() {
                     <p className="eyebrow">{project.category}</p>
                     <h3 className="mt-2 text-2xl font-extrabold text-ink dark:text-paper">{project.title}</h3>
                   </div>
-                  {/* <div className="flex gap-2">
-                    <a href={project.github} aria-label={`${project.title} GitHub`} className="focus-ring grid h-10 w-10 place-items-center rounded-md bg-slate-100 text-slate-700 transition hover:bg-royal hover:text-white dark:bg-white/10 dark:text-slate-200 dark:hover:bg-skyline dark:hover:text-ink">
-                      <FaGithub />
+                  {project.demo && (
+                    <a
+                      href={project.demo}
+                      target="_blank"
+                      rel="noreferrer"
+                      aria-label={`${project.title} live demo`}
+                      className="focus-ring inline-flex items-center gap-2 rounded-md bg-slate-100 px-3 py-2 text-xs font-bold text-slate-700 transition hover:bg-royal hover:text-white dark:bg-white/10 dark:text-slate-200 dark:hover:bg-skyline dark:hover:text-ink"
+                    >
+                      <FaExternalLinkAlt /> Live Demo
                     </a>
-                    <a href={project.demo} aria-label={`${project.title} live demo`} className="focus-ring grid h-10 w-10 place-items-center rounded-md bg-slate-100 text-slate-700 transition hover:bg-royal hover:text-white dark:bg-white/10 dark:text-slate-200 dark:hover:bg-skyline dark:hover:text-ink">
-                      <FaExternalLinkAlt />
-                    </a>
-                  </div> */}
+                  )}
                 </div>
                 <p className="mt-4 text-sm leading-7 text-slate-700 dark:text-slate-300">{project.description}</p>
                 <div className="mt-5 flex flex-wrap gap-2">
@@ -72,7 +75,7 @@ export function Projects() {
                     </span>
                   ))}
                 </div>
-                <div className="mt-6 grid gap-5 sm:grid-cols-2">
+                <div className={`mt-6 grid gap-5 ${project.responsibilities ? 'sm:grid-cols-2' : ''}`}>
                   <div>
                     <h4 className="text-sm font-extrabold text-ink dark:text-paper">Key Features</h4>
                     <ul className="mt-3 space-y-2 text-sm text-slate-600 dark:text-slate-300">
@@ -81,14 +84,16 @@ export function Projects() {
                       ))}
                     </ul>
                   </div>
-                  <div>
-                    <h4 className="text-sm font-extrabold text-ink dark:text-paper">Responsibilities</h4>
-                    <ul className="mt-3 space-y-2 text-sm text-slate-600 dark:text-slate-300">
-                      {project.responsibilities.map((responsibility) => (
-                        <li key={responsibility}>{responsibility}</li>
-                      ))}
-                    </ul>
-                  </div>
+                  {project.responsibilities && (
+                    <div>
+                      <h4 className="text-sm font-extrabold text-ink dark:text-paper">Responsibilities</h4>
+                      <ul className="mt-3 space-y-2 text-sm text-slate-600 dark:text-slate-300">
+                        {project.responsibilities.map((responsibility) => (
+                          <li key={responsibility}>{responsibility}</li>
+                        ))}
+                      </ul>
+                    </div>
+                  )}
                 </div>
               </div>
             </motion.article>

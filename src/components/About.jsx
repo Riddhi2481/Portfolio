@@ -5,16 +5,16 @@ import { Section, reveal } from './Section';
 
 export function About() {
   const strengths = [
-    ['API-first backend design', FaCode],
-    ['Database performance tuning', FaDatabase],
-    ['Secure authentication flows', FaShieldAlt]
+    ['Full-stack web development', FaCode],
+    ['Frontend and backend integration', FaDatabase],
+    ['Database-backed applications', FaShieldAlt]
   ];
 
   return (
     <Section
       id="about"
       eyebrow="About Me"
-      title="Backend engineer focused on reliable enterprise systems."
+      title="Full-stack developer building practical web applications."
       description={profile.objective}
       className="bg-white dark:bg-ink"
     >
@@ -53,7 +53,7 @@ export function About() {
               ['Experience', profile.experience],
               ['Company', profile.company],
               ['Location', profile.location],
-              ['Core Stack', 'Java, Spring Boot, REST APIs, MySQL, JWT']
+              ['Core Stack', 'Java, Spring Boot, React.js, Node.js, Express.js, MongoDB, MySQL']
             ].map(([term, detail]) => (
               <div key={term} className="flex items-start justify-between gap-6 border-b border-slate-200 pb-4 last:border-0 last:pb-0 dark:border-white/10">
                 <dt className="text-sm font-semibold text-slate-500 dark:text-slate-400">{term}</dt>

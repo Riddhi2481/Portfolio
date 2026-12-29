@@ -92,8 +92,8 @@ export function Contact() {
     <Section
       id="contact"
       eyebrow="Contact"
-      title="Ready to discuss backend Java opportunities."
-      description="Use the form or direct links to connect about Java, Spring Boot, REST API, MySQL, or enterprise backend roles."
+      title="Ready to discuss freelance full-stack projects."
+      description="Use the form or direct links to connect about full-stack web applications, Java, Spring Boot, React.js, REST APIs, database integration, or AI-based applications."
       className="bg-white dark:bg-ink"
     >
       <div className="grid gap-6 lg:grid-cols-[0.85fr_1.15fr]">
@@ -164,7 +164,7 @@ export function Contact() {
               className="focus-ring rounded-md border border-slate-200 bg-white px-4 py-3 font-medium text-ink dark:border-white/10 dark:bg-ink dark:text-paper"
               type="text"
               name="subject"
-              placeholder="Backend Java Developer role"
+              placeholder="Full-stack project or opportunity"
               value={formData.subject}
               onChange={handleChange}
               required
